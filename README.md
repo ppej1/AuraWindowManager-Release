@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.3.apk">
-    <img src="https://img.shields.io/badge/Download-v1.0.3%20APK%20(3.21%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
+  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.4.apk">
+    <img src="https://img.shields.io/badge/Download-v1.0.4%20APK%20(3.24%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
   </a>
   <img src="https://img.shields.io/badge/Android%20XR-API%2033%2B-34C759?style=for-the-badge" alt="Android XR">
   <a href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api">
@@ -56,7 +56,7 @@
 ### 1. 올인원 컨트롤 허브 & 런처 (Control Hub & Launcher)
 - **실시간 시스템 정보 보드**: 시간·날짜, CPU/GPU 사용률, RAM, 저장공간, 업타임, Wi-Fi 상세(SSID/신호/링크속도/IP), 배터리 전력·전압·전류, **세부 온도 센서 6종**(CPU · GPU · NPU · XR 본체 · 글래스 프레임 · 배터리)
 - **빠른 설정 (Quick Settings — OS 네이티브 원터치 제어)**: Wi-Fi, 블루투스, 비행기 모드, 방해 금지, 위치, 자동 회전, 강제 다크, 야간 모드, 마이크 차단, 화면 전송, 스크린샷, 화면 녹화, **입체 뷰, 이동 모드, 화면 재정렬, 바닥, 색상 반전, 색상 보정** + **실시간 자막 · TV 리모컨 · Quick Share 등 서드파티 앱 타일 자동 탐색** (접근성 기반 OS 네이티브 타일 클릭으로 크래시 없이 기본 OS와 동일 동작)
-- **즐겨찾기 앱 & 묶음 실행 (Multi-Launch Groups)**: 자주 쓰는 2D 앱 2~4개를 하나의 폴더 타일로 묶어 한 번에 실행 (겹치는 앱 유지 · 나머지 자동 정리 · 공간 전용 XR/OpenXR 앱 자동 감지 및 묶음 대상 제외)
+- **즐겨찾기 앱 & 묶음 실행 (Multi-Launch Groups)**: 자주 쓰는 앱 2~4개를 하나의 폴더 타일로 묶어 한 번에 실행 (겹치는 앱 유지 · 나머지 자동 정리 · 공간 XR 앱 기본 자동 제외 + **`제외 앱 관리` 창에서 PC 커넥트 등 수동 허용/제외 가능**)
 - **실행 중인 앱 관리 · 19종 프리셋 편집 · 자동 화면 재정렬**: 즉시 포커스 이동, **가로 오름차순 19종 크기 프리셋(세로형 XR/울트라 브라우저 2종 포함) 및 표시/숨김 `편집`**, **일괄 크기 적용 (`일괄 크기`)**, 포커스 전환·크기 변경·종료·묶음 실행 시 **자동 화면 재정렬**(설정에서 켜기/끄기), 5창 제한 보호 토글(`🔒`), 개별 종료 및 **모두 종료**
 - **알림 센터**: 탭으로 앱 열기, 좌/우 스와이프 삭제, 길게 눌러 앱 알림 설정 이동
 
@@ -107,7 +107,7 @@
    - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
-1. **[AuraWindowManager-v1.0.3.apk 바로 다운로드 (3.21 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.3.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
+1. **[AuraWindowManager-v1.0.4.apk 바로 다운로드 (3.24 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.4.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
 2. 앱 실행 시 나타나는 **초기 필수 설정** 3단계 완료:
    - **1) Shizuku 권한 승인** (`권한 요청` → `항상 허용`)
    - **2) 배터리 최적화 해제** (`제한 없음`)
