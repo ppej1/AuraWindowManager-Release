@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.4.apk">
-    <img src="https://img.shields.io/badge/Download-v1.0.4%20APK%20(3.24%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
+  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.5.apk">
+    <img src="https://img.shields.io/badge/Download-v1.0.5%20APK%20(3.38%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
   </a>
   <img src="https://img.shields.io/badge/Android%20XR-API%2033%2B-34C759?style=for-the-badge" alt="Android XR">
   <a href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api">
@@ -56,8 +56,12 @@
 ### 1. 올인원 컨트롤 허브 & 런처 (Control Hub & Launcher)
 - **실시간 시스템 정보 보드**: 시간·날짜, CPU/GPU 사용률, RAM, 저장공간, 업타임, Wi-Fi 상세(SSID/신호/링크속도/IP), 배터리 전력·전압·전류, **세부 온도 센서 6종**(CPU · GPU · NPU · XR 본체 · 글래스 프레임 · 배터리)
 - **빠른 설정 (Quick Settings — OS 네이티브 원터치 제어)**: Wi-Fi, 블루투스, 비행기 모드, 방해 금지, 위치, 자동 회전, 강제 다크, 야간 모드, 마이크 차단, 화면 전송, 스크린샷, 화면 녹화, **입체 뷰, 이동 모드, 화면 재정렬, 바닥, 색상 반전, 색상 보정** + **실시간 자막 · TV 리모컨 · Quick Share 등 서드파티 앱 타일 자동 탐색** (접근성 기반 OS 네이티브 타일 클릭으로 크래시 없이 기본 OS와 동일 동작)
-- **즐겨찾기 앱 & 묶음 실행 (Multi-Launch Groups)**: 자주 쓰는 앱 2~4개를 하나의 폴더 타일로 묶어 한 번에 실행 (겹치는 앱 유지 · 나머지 자동 정리 · 공간 XR 앱 기본 자동 제외 + **`제외 앱 관리` 창에서 PC 커넥트 등 수동 허용/제외 가능**)
-- **실행 중인 앱 관리 · 19종 프리셋 편집 · 자동 화면 재정렬**: 즉시 포커스 이동, **가로 오름차순 19종 크기 프리셋(세로형 XR/울트라 브라우저 2종 포함) 및 표시/숨김 `편집`**, **일괄 크기 적용 (`일괄 크기`)**, 포커스 전환·크기 변경·종료·묶음 실행 시 **자동 화면 재정렬**(설정에서 켜기/끄기), 5창 제한 보호 토글(`🔒`), 개별 종료 및 **모두 종료**
+- **즐겨찾기 앱 & 묶음 실행 (Multi-Launch Groups — 최대 5개)**: 자주 쓰는 앱 **2~5개**를 순서 · 앱별 창 크기 · 보호 우선순위까지 함께 묶어 원터치 실행 (실행 중인 앱 조합 바로 묶음 저장/갱신 · 묶음 복사 · 1:1 앱 교체 시 크기/순서/보호 승계 · 이미 열려 있는 앱은 연결 끊김 없이 순서만 정렬 · 공간 XR 앱 기본 자동 제외 + `제외 앱 관리` 수동 허용/제외)
+- **실행 중인 앱 관리 · 무중단 포커스 · 보호 우선순위(`#1~#4`) · 24종+커스텀 프리셋**:
+  - **OS 수준 무재시작 포커스(`moveTaskToFront`)**: PC 커넥트·넷플릭스 재생 중에도 포커스 전환 시 연결/재생 끊김 없음
+  - **보호 우선순위 (`#1~#4` · `▲`/`▼`) & 무중단 허브 열기 (`Aura Hub` 빠른 설정 타일 / 상단 알림바)**: 4개 보호 + 5번째 앱 실행 시 Aura가 양보하며, 알림바/`Aura Hub` 타일로 다시 열면 마지막 비보호 앱만 닫고 보호 앱 4개를 최소화 없이 유지 (Aura 닫으면 밀려났던 앱 자동 복원)
+  - **24종 + 사용자 커스텀 크기 프리셋**: `전체` · `⭐ 즐겨찾기(가장 많이 쓰는 프리셋 자동 정렬)` · `포트레이트/스퀘어/와이드/파노라마` × `소/중/대` 2축 필터, **기본 카테고리 저장**, 실행 중인 앱의 현재 수동 크기를 자동 분류와 함께 커스텀 프리셋으로 등록
+  - **일괄 크기 적용 (`일괄 크기`)**, **자동 화면 재정렬(기본 ON)**, 개별 종료 및 **모두 종료**
 - **알림 센터**: 탭으로 앱 열기, 좌/우 스와이프 삭제, 길게 눌러 앱 알림 설정 이동
 
 ### 2. 4가지 반응형 레이아웃 모드 (4 Responsive Layout Modes)
@@ -90,7 +94,7 @@
 - **멀티 사운드 (`Multi Sound`)**: `TAKE_AUDIO_FOCUS` 제어로 여러 앱 소리 동시 재생
 - **앱 옵션 (`App Options / AppOps`)**: 앱별 권한/동작(배터리 최적화 제외, 앱 일시중지/동결 등) 상세 설명과 안전한 초기화
 - **액티비티 런처 (`Activity Launcher`)**: 앱 내부 숨겨진 화면(Activity) 검색·즐겨찾기·바로 실행
-- **JSON 백업 / 복구**: 허브·창 크기·다크모드·멀티 사운드·앱 옵션 전체 또는 항목별 백업 및 복구 (미설치 앱 설정도 보존 후 추후 설치 시 자동 반영)
+- **JSON 백업 / 복구**: 허브 포함 6개 탭 전체 또는 항목별 백업 · **불러오기 시 원하는 탭만 선택 적용 가능** (미설치 앱 설정도 보존 후 추후 설치 시 자동 반영)
 
 | 창 크기 관리 (Window Size) | 앱 옵션 (App Options) | 액티비티 런처 (Activities) |
 | :---: | :---: | :---: |
@@ -107,7 +111,7 @@
    - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
-1. **[AuraWindowManager-v1.0.4.apk 바로 다운로드 (3.24 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.4.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
+1. **[AuraWindowManager-v1.0.5.apk 바로 다운로드 (3.38 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.5.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
 2. 앱 실행 시 나타나는 **초기 필수 설정** 3단계 완료:
    - **1) Shizuku 권한 승인** (`권한 요청` → `항상 허용`)
    - **2) 배터리 최적화 해제** (`제한 없음`)
