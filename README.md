@@ -63,7 +63,7 @@
 ### 2. 4가지 반응형 레이아웃 모드 (4 Responsive Layout Modes)
 상단 창 크기 프리셋 버튼 5종으로 원터치 전환:
 - **일반 / 대형 모드 (Standard / Large)**: PC 스타일 좌측 사이드바 + 대시보드 2단 레이아웃
-- **가로 태스크바 모드 (Horizontal Taskbar)**: 얇은 가로 바 형태로 상·하단 상주 (팝업·다른 탭 선택 시 자동 세로 확장 후 허브 복귀 시 원래 높이 복원)
+- **가로 태스크바 모드 (Horizontal Taskbar)**: 얇은 가로 바 형태로 상·하단 상주 (팝업·다른 탭 선택 시 자동 세로 확장 후 허브 복귀 시 원래 높이 복원; 다른 탭에서 창 높이를 가로모드 범위로 직접 줄이면 자동으로 허브 탭 전환)
 - **세로 허브 모드 (Portrait Hub)**: 한쪽 공간에 세로로 띄워두는 런처 모드
 - **미니 보드 모드 (Mini Board)**: 시스템 정보 보드만 띄우는 초소형 위젯 모드 (항목 수에 맞춰 높이 자동 맞춤)
 
@@ -107,7 +107,7 @@
    - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
-1. **[Releases 페이지](https://github.com/ppej1/AuraWindowManager-Release/releases/latest)**에서 최신 `AuraWindowManager-v1.0.0.apk` (`3.16 MB`) 다운로드 후 설치
+1. **[Releases 페이지](https://github.com/ppej1/AuraWindowManager-Release/releases/latest)**에서 최신 `AuraWindowManager-v1.0.1.apk` (`3.16 MB`) 다운로드 후 설치
 2. 앱 실행 시 나타나는 **초기 필수 설정** 3단계 완료:
    - **1) Shizuku 권한 승인** (`권한 요청` → `항상 허용`)
    - **2) 배터리 최적화 해제** (`제한 없음`)
