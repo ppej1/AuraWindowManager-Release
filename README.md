@@ -10,7 +10,9 @@
     <img src="https://img.shields.io/badge/Download-Latest%20APK%20(3.16%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
   </a>
   <img src="https://img.shields.io/badge/Android%20XR-API%2033%2B-34C759?style=for-the-badge" alt="Android XR">
-  <img src="https://img.shields.io/badge/Powered%20by-Shizuku-8E8DFF?style=for-the-badge" alt="Shizuku">
+  <a href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api">
+    <img src="https://img.shields.io/badge/Powered%20by-Shizuku-8E8DFF?style=for-the-badge" alt="Shizuku">
+  </a>
   <img src="https://img.shields.io/badge/Languages-KO%20%7C%20EN%20%7C%20JA-FF9F0A?style=for-the-badge" alt="KO EN JA">
 </p>
 
@@ -18,31 +20,45 @@
 
 ![Aura Window Manager Hub - AMOLED Black](media/hub_amoled.png)
 
-## 🎬 시연 영상 / Demo Video
+## 🎬 핵심 기능 실기 시연 / Live XR Demos
 
-> **26초 핵심 시연**: 테마 10종 전환(AMOLED `#000000` ↔ 라이트) · 4가지 반응형 레이아웃 프리셋 전환(일반 / 가로 태스크바 / 세로 허브 / 미니 보드) · 앱 실행 & 5창 초과 보호(`🔒`) · 주요 관리 탭  
-> 🎥 **[시연 영상 보기 / Watch Demo Video (`aura_demo.mp4`, 10.5 MB)](https://github.com/ppej1/AuraWindowManager-Release/raw/main/media/aura_demo.mp4)**
+### 1. 다른 앱 창 크기 자유 변경 & 종료 후 재실행 시 자동 복원
+> 앱 창 크기를 세로폰(`540×960`) · 울트라와이드(`1840×780`) 등 원하는 비율로 즉시 변경하고, **앱을 완전히 종료했다가 다시 켜도 저장된 크기로 자동 복원**합니다.  
+> *Freely resize any app window (Portrait, Square, Ultrawide, Custom) and automatically restore its saved size whenever relaunched.*
+
+![Window Size Resize & Auto-Restore Demo](media/demo_01_window_size.gif)
+
+### 2. 허브 커스터마이즈 & 메인 화면 길게 눌러 드래그 앤 드롭 순서 변경
+> 즐겨찾기 앱 · 묶음 실행 · 빠른 설정 · 시스템 정보 보드를 자유롭게 추가/편집하고, **메인 화면에서 길게 눌러 드래그 앤 드롭**으로 원하는 위치까지 한 번에 이동할 수 있습니다.  
+> *Add Favorites, Quick Settings, and Board metrics, then long-press & drag directly on the Hub to reorder them freely.*
+
+![Hub Customize & Drag-and-Drop Reorder Demo](media/demo_02_hub_drag.gif)
+
+### 3. 5창 초과 시 앱 보호 유지 (`🔒`) & 일괄 정리 (`모두 종료`)
+> Android XR의 최대 5개 동시 실행 제한에서도 중요한 앱에 **`🔒 보호 유지`**를 켜두면, **6번째 앱을 실행해도 보호 중인 앱은 꺼지지 않고 유지**됩니다. (개별 닫기·모두 종료 시에는 정상 종료되며 보호도 자동 해제됩니다.)  
+> *Lock key running apps (`🔒`) so opening a 6th app replaces an unprotected window instead of closing your protected apps. Closing an app automatically clears its lock.*
+
+![5-Window Cap App Protection Demo](media/demo_03_protect_6th.gif)
+
+> 🎥 **[레이아웃 전환 & 테마 10종 시연 영상 보기 (`aura_demo.mp4`)](https://github.com/ppej1/AuraWindowManager-Release/raw/main/media/aura_demo.mp4)**
 
 ---
 
 ## ✨ 주요 기능 / Key Features
 
 ### 1. 올인원 컨트롤 허브 & 런처 (Control Hub & Launcher)
-- **실시간 시스템 정보 보드**: 시간·날짜, CPU/GPU 사용률, RAM, 저장공간, 업타임, Wi-Fi 상세(SSID/신호/링크속도/IP), 배터리 전력·전압·전류, **세부 온도 센서 6종**(CPU · GPU · NPU · XR 본체 · 글래스 프레임 · 배터리) 실시간 모니터링
+- **실시간 시스템 정보 보드**: 시간·날짜, CPU/GPU 사용률, RAM, 저장공간, 업타임, Wi-Fi 상세(SSID/신호/링크속도/IP), 배터리 전력·전압·전류, **세부 온도 센서 6종**(CPU · GPU · NPU · XR 본체 · 글래스 프레임 · 배터리)
 - **확장 빠른 설정 (Quick Settings)**: Wi-Fi, 블루투스, 비행기 모드, 방해 금지, 위치, 자동 회전, 강제 다크, 야간 모드, 마이크 음소거, 화면 전송, 스크린샷/녹화, 공간화/여행 모드, 화면 재정렬 + **설치된 서드파티 앱의 QS 타일 자동 탐색**
 - **즐겨찾기 앱 & 묶음 실행 (Multi-Launch Groups)**: 자주 쓰는 앱 2~4개를 하나의 폴더 타일로 묶어 한 번에 실행 (겹치는 앱은 유지하고 나머지 앱만 자동 정리)
-- **메인 화면 길게 눌러 드래그 앤 드롭 순서 변경**: 보드·빠른 설정·즐겨찾기·묶음 타일을 메인 화면에서 바로 원하는 위치로 자유롭게 이동
-- **실행 중인 앱 관리 & 보호 유지 (`🔒`)**:
-  - 실행 중인 앱으로 즉시 포커스 이동, 프리셋 창 크기 빠른 변경, 개별 종료 및 **모두 종료** (제미나이 등 크로스-패키지/시스템 앱까지 깔끔하게 종료)
-  - **5창 제한 보호 토글 (`🔒`)**: XR의 최대 5개 동시 실행 제한에서 중요한 앱이 밀려나지 않도록 보호 유지 (창 닫기·종료 시 자동 해제)
+- **실행 중인 앱 관리 & 보호 유지 (`🔒`)**: 즉시 포커스 이동, 창 크기 빠른 변경, 5창 제한 보호 토글(`🔒`), 개별 종료 및 **모두 종료** (제미나이 등 크로스-패키지·기본 앱까지 깔끔히 종료)
 - **알림 센터**: 탭으로 앱 열기, 좌/우 스와이프 삭제, 길게 눌러 앱 알림 설정 이동
 
 ### 2. 4가지 반응형 레이아웃 모드 (4 Responsive Layout Modes)
 상단 창 크기 프리셋 버튼 5종으로 원터치 전환:
 - **일반 / 대형 모드 (Standard / Large)**: PC 스타일 좌측 사이드바 + 대시보드 2단 레이아웃
-- **가로 태스크바 모드 (Horizontal Taskbar)**: 얇은 가로 바 형태로 화면 상·하단에 상주 (팝업·다른 탭 선택 시 자동으로 세로 확장 후 허브 복귀 시 원래 높이 복원)
+- **가로 태스크바 모드 (Horizontal Taskbar)**: 얇은 가로 바 형태로 상·하단 상주 (팝업·다른 탭 선택 시 자동 세로 확장 후 허브 복귀 시 원래 높이 복원)
 - **세로 허브 모드 (Portrait Hub)**: 한쪽 공간에 세로로 띄워두는 런처 모드
-- **미니 보드 모드 (Mini Board)**: 시스템 정보 보드만 깔끔하게 띄우는 초소형 위젯 모드 (항목 수에 맞춰 높이 자동 맞춤)
+- **미니 보드 모드 (Mini Board)**: 시스템 정보 보드만 띄우는 초소형 위젯 모드 (항목 수에 맞춰 높이 자동 맞춤)
 
 | 가로 태스크바 모드 (Horizontal Taskbar) |
 | :---: |
@@ -65,7 +81,7 @@
 - **창 크기 자동 저장·복원 (`Window Size`)**: 앱별 창 크기 기억, 접근성 기반 빠른 리사이즈, 강제 리사이즈(Force Resizable) 지원
 - **다크모드 관리 (`Dark Mode`)**: 앱별 강제 다크모드(`debug.hwui.force_dark`) 자동 전환
 - **멀티 사운드 (`Multi Sound`)**: `TAKE_AUDIO_FOCUS` 제어로 여러 앱 소리 동시 재생
-- **앱 옵션 (`App Options / AppOps`)**: 앱별 권한/동작(배터리 최적화 제외, 앱 일시중지/동결 등) 상세 설명과 안전한 초기화 제공
+- **앱 옵션 (`App Options / AppOps`)**: 앱별 권한/동작(배터리 최적화 제외, 앱 일시중지/동결 등) 상세 설명과 안전한 초기화
 - **액티비티 런처 (`Activity Launcher`)**: 앱 내부 숨겨진 화면(Activity) 검색·즐겨찾기·바로 실행
 - **JSON 백업 / 복구**: 허브·창 크기·다크모드·멀티 사운드·앱 옵션 전체 또는 항목별 백업 및 복구 (미설치 앱 설정도 보존 후 추후 설치 시 자동 반영)
 
@@ -79,7 +95,9 @@
 
 ### 사전 준비 (Requirements)
 1. **Android XR (XREAL Aura)** 또는 Android 13+ (API 33+) 기기
-2. **[Shizuku](https://shizuku.rikka.app/)** 설치 및 무선 디버깅으로 서비스 시작
+2. **Shizuku** 설치 및 무선 디버깅으로 서비스 시작
+   - 🌐 공식 홈페이지: https://shizuku.rikka.app/
+   - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
 1. **[Releases 페이지](https://github.com/ppej1/AuraWindowManager-Release/releases/latest)**에서 최신 `AuraWindowManager-v1.0.0.apk` (`3.16 MB`) 다운로드 후 설치
@@ -101,6 +119,6 @@
 ## 📜 오픈소스 라이선스 고지 / Open Source Licenses
 
 본 앱은 아래 오픈소스 라이브러리를 사용합니다. 전문은 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)에서 확인할 수 있습니다.
-- **Shizuku API & Provider** (`dev.rikka.shizuku:api`, `provider`) — MIT License
+- **Shizuku API & Provider** (`dev.rikka.shizuku:api`, `provider`) — MIT License ([공식 사이트](https://shizuku.rikka.app/) · [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api))
 - **AndroidX / Jetpack Compose / Material 3** — Apache License 2.0
 - **Kotlin Standard Library / Coroutines / Serialization** — Apache License 2.0
