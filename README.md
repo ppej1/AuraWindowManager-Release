@@ -22,6 +22,15 @@
 
 ## 🎬 핵심 기능 실기 시연 / Live XR Demos
 
+### ▶ YouTube 풀버전 HD 시연 영상 (Full HD Demos on YouTube)
+
+| 전체 핵심 기능 시연 (Full Showcase — 4 Chapters) | 테마 10종 & 4가지 레이아웃 전환 (Themes & Layouts) |
+| :---: | :---: |
+| [![Watch Full Demo on YouTube](https://img.youtube.com/vi/r5mHnxJLmjs/hqdefault.jpg)](https://youtu.be/r5mHnxJLmjs) | [![Watch Themes & Layouts Demo on YouTube](https://img.youtube.com/vi/b4uy1RJFcSY/hqdefault.jpg)](https://youtu.be/b4uy1RJFcSY) |
+| [![YouTube](https://img.shields.io/badge/YouTube-전체%20시연%20보기-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/r5mHnxJLmjs) | [![YouTube](https://img.shields.io/badge/YouTube-테마·레이아웃%20시연-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/b4uy1RJFcSY) |
+
+---
+
 ### 1. 다른 앱 창 크기 자유 변경 & 종료 후 재실행 시 자동 복원
 > 앱 창 크기를 세로폰(`540×960`) · 울트라와이드(`1840×780`) 등 원하는 비율로 즉시 변경하고, **앱을 완전히 종료했다가 다시 켜도 저장된 크기로 자동 복원**합니다.  
 > *Freely resize any app window (Portrait, Square, Ultrawide, Custom) and automatically restore its saved size whenever relaunched.*
@@ -39,8 +48,6 @@
 > *Lock key running apps (`🔒`) so opening a 6th app replaces an unprotected window instead of closing your protected apps. Closing an app automatically clears its lock.*
 
 ![5-Window Cap App Protection Demo](media/demo_03_protect_6th.gif)
-
-> 🎥 **[레이아웃 전환 & 테마 10종 시연 영상 보기 (`aura_demo.mp4`)](https://github.com/ppej1/AuraWindowManager-Release/raw/main/media/aura_demo.mp4)**
 
 ---
 
