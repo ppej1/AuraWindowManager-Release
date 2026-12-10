@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.7.apk">
-    <img src="https://img.shields.io/badge/Download-v1.0.7%20APK%20(3.62%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
+  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.8.apk">
+    <img src="https://img.shields.io/badge/Download-v1.0.8%20APK%20(3.62%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
   </a>
   <img src="https://img.shields.io/badge/Android%20XR-API%2033%2B-34C759?style=for-the-badge" alt="Android XR">
   <a href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api">
@@ -59,7 +59,7 @@
 - **빠른 설정 (Quick Settings — OS 네이티브 원터치 제어)**: Wi-Fi, 블루투스, 비행기 모드, 방해 금지, 위치, 자동 회전, 강제 다크, 야간 모드, 마이크 차단, 화면 전송, 스크린샷, 화면 녹화, **입체 뷰, 이동 모드, 화면 재정렬, 바닥, 모든 창 내리기(홈), 색상 반전, 색상 보정** + **실시간 자막 · TV 리모컨 · Quick Share 등 서드파티 앱 타일 자동 탐색** (접근성 기반 OS 네이티브 타일 클릭으로 크래시 없이 기본 OS와 동일 동작)
 - **즐겨찾기 앱 & 묶음 실행 (Multi-Launch Groups — 최대 5개)**:
   - 신규 설치 앱 실시간 반영 및 즐겨찾기/앱 목록 통일 (삼성 인터넷 등 누락 해소)
-  - 자주 쓰는 앱 **2~5개**를 **순서 · 앱별 창 크기 · 보호 우선순위**까지 함께 묶어 원터치 실행 (실행 중인 앱 조합 바로 묶음 저장/기존 묶음 갱신 · 묶음 복사 · **1:1 앱 교체 시 크기/순서/보호 승계** · 이미 열려 있는 앱은 기본 유지하며 연결 끊김 없이 순서만 정렬 · 공간 XR 앱 기본 자동 제외 + `제외 앱 관리` 수동 허용/제외)
+  - 자주 쓰는 앱 **2~5개**를 **순서 · 앱별 창 크기 · 보호 우선순위**까지 함께 묶어 원터치 실행 (실행 중인 앱 조합 바로 묶음 저장/기존 묶음 갱신 시 Aura 포함 여부 선택; 포함하면 현재 포커스 순위·창 크기·보호 상태 저장/복원 · 묶음 복사 · **1:1 앱 교체 시 크기/순서/보호 승계** · 이미 열려 있는 앱은 기본 유지하며 연결 끊김 없이 순서만 정렬 · 공간 XR 앱 기본 자동 제외 + `제외 앱 관리` 수동 허용/제외)
 - **실행 중인 앱 관리 · 무중단 포커스 · 보호 우선순위(`#1~#4`) · 24종+커스텀 프리셋**:
   - **OS 수준 무재시작 포커스(`moveTaskToFront`)**: PC 커넥트·넷플릭스 재생 중에도 포커스 전환 시 연결/재생 끊김 없음
   - **실행 앱 교체 및 안정적 슬롯 정렬**: 앱 교체 시 같은 슬롯과 보호 잠금을 승계하고, 앱 실행·종료·교체 후 역순 포커스와 화면 재정렬 수행
@@ -116,7 +116,7 @@
    - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
-1. **[AuraWindowManager-v1.0.7.apk 바로 다운로드 (3.62 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.7.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
+1. **[AuraWindowManager-v1.0.8.apk 바로 다운로드 (3.62 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.8.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
 2. 앱 실행 시 나타나는 **초기 필수 설정** 3단계 완료:
    - **1) Shizuku 권한 승인** (`권한 요청` → `항상 허용`)
    - **2) 배터리 최적화 해제** (`제한 없음`)
@@ -126,6 +126,9 @@
 ---
 
 ## 📋 최근 업데이트 내역 / Changelog
+
+### v1.0.8
+- **[추가]** 실행 중인 앱 조합 저장 시 Aura Window Manager 포함 여부 선택; 포함하면 현재 포커스 순위·창 크기·보호(🔒) 상태를 저장하고 묶음 실행 시 복원
 
 ### v1.0.7
 - **[수정]** 허브 주기 갱신 중 반복되던 SystemUI 빠른 설정 타일 `dumpsys`를 제거해 XR 창 움찔 현상 해결
