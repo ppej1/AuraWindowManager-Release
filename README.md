@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.6.apk">
-    <img src="https://img.shields.io/badge/Download-v1.0.6%20APK%20(3.62%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
+  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.7.apk">
+    <img src="https://img.shields.io/badge/Download-v1.0.7%20APK%20(3.62%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
   </a>
   <img src="https://img.shields.io/badge/Android%20XR-API%2033%2B-34C759?style=for-the-badge" alt="Android XR">
   <a href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api">
@@ -55,6 +55,7 @@
 
 ### 1. 올인원 컨트롤 허브 & 런처 (Control Hub & Launcher)
 - **실시간 시스템 정보 보드**: 시간·날짜, CPU/GPU 사용률, RAM, 저장공간, 업타임, Wi-Fi 상세(SSID/신호/링크속도/IP), 배터리 전력·전압·전류, **세부 온도 센서 6종**(CPU · GPU · NPU · XR 본체 · 글래스 프레임 · 배터리)
+- **허브 상태 갱신 최적화**: 시계 1초 갱신, 허브 데이터·실행 앱 상태 3초 갱신; 허브 백그라운드 시 일시 중지 및 SystemUI 타일 전체 덤프 반복 방지
 - **빠른 설정 (Quick Settings — OS 네이티브 원터치 제어)**: Wi-Fi, 블루투스, 비행기 모드, 방해 금지, 위치, 자동 회전, 강제 다크, 야간 모드, 마이크 차단, 화면 전송, 스크린샷, 화면 녹화, **입체 뷰, 이동 모드, 화면 재정렬, 바닥, 모든 창 내리기(홈), 색상 반전, 색상 보정** + **실시간 자막 · TV 리모컨 · Quick Share 등 서드파티 앱 타일 자동 탐색** (접근성 기반 OS 네이티브 타일 클릭으로 크래시 없이 기본 OS와 동일 동작)
 - **즐겨찾기 앱 & 묶음 실행 (Multi-Launch Groups — 최대 5개)**:
   - 신규 설치 앱 실시간 반영 및 즐겨찾기/앱 목록 통일 (삼성 인터넷 등 누락 해소)
@@ -115,7 +116,7 @@
    - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
-1. **[AuraWindowManager-v1.0.6.apk 바로 다운로드 (3.62 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.6.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
+1. **[AuraWindowManager-v1.0.7.apk 바로 다운로드 (3.62 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.7.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
 2. 앱 실행 시 나타나는 **초기 필수 설정** 3단계 완료:
    - **1) Shizuku 권한 승인** (`권한 요청` → `항상 허용`)
    - **2) 배터리 최적화 해제** (`제한 없음`)
@@ -125,6 +126,11 @@
 ---
 
 ## 📋 최근 업데이트 내역 / Changelog
+
+### v1.0.7
+- **[수정]** 허브 주기 갱신 중 반복되던 SystemUI 빠른 설정 타일 `dumpsys`를 제거해 XR 창 움찔 현상 해결
+- **[개선]** 허브 데이터·실행 앱 상태는 전면에서 3초 간격 갱신, 백그라운드에서는 중지하며 중복 갱신 방지
+- **[개선]** 시계 표시 1초 갱신 유지; 빠른 설정 타일 전체 상태는 진입 시와 Aura 내 타일 조작 후 동기화
 
 ### v1.0.6
 - **[추가]** 실행 중인 앱 카드에서 앱 교체, 포커스 순위와 보호 상태 승계; 교체한 슬롯에 새 앱을 배치하고 역순 포커스 전환 후 화면 재정렬
