@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.10.apk">
-    <img src="https://img.shields.io/badge/Download-v1.0.10%20APK%20(3.60%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
+  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.11.apk">
+    <img src="https://img.shields.io/badge/Download-v1.0.11%20APK%20(3.92%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
   </a>
   <img src="https://img.shields.io/badge/Android%20XR-API%2033%2B-34C759?style=for-the-badge" alt="Android XR">
   <a href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api">
@@ -103,13 +103,14 @@
 | :---: | :---: |
 | ![Themes Picker](media/themes_picker.png) | ![Light Theme](media/hub_light.png) |
 
-### 4. 앱별 고급 관리 탭 (5 Dedicated Management Tabs)
+### 4. 앱별 고급 관리 & 입력키 관리 탭 (6 Dedicated Management Tabs)
 - **창 관리 (`Windows`)**: 앱별 창 크기 자동 저장·복원, 접근성 기반 빠른 리사이즈, 강제 리사이즈(Force Resizable) 지원
 - **다크모드 관리 (`Dark Mode`)**: 앱별 강제 다크모드(`debug.hwui.force_dark`) 자동 전환
 - **멀티 사운드 (`Multi Sound`)**: `TAKE_AUDIO_FOCUS` 제어로 여러 앱 소리 동시 재생
 - **앱 옵션 (`App Options / AppOps`)**: 앱별 권한/동작(배터리 최적화 제외, 앱 일시중지/동결 등) 상세 설명과 안전한 초기화
 - **액티비티 런처 (`Activity Launcher`)**: 앱 내부 숨겨진 화면(Activity) 검색·즐겨찾기·바로 실행
-- **JSON 백업 / 복구**: 허브 포함 6개 탭 전체 또는 항목별 백업 · **불러오기 시 원하는 탭만 선택 적용 가능** (미설치 앱 설정도 보존 후 추후 설치 시 자동 반영)
+- **입력키 관리 (`Key Manager`)**: 전체 ↔ 앱별 프로파일(상속/덮어쓰기), 버튼 일괄 등록, 4모드 단일키(`짧게/더블/트리플/길게`) & 2키 콤보, 표준 104키 영문/두벌식 가상 키보드, 가상 마우스 & 컨트롤러 자이로 에어마우스, XR 카메라 전용 액션 4종
+- **JSON 백업 / 복구**: 허브 포함 7개 탭 전체 또는 항목별 백업 · **불러오기 시 원하는 탭만 선택 적용 가능** (미설치 앱 설정도 보존 후 추후 설치 시 자동 반영)
 
 | 창 크기 관리 (Window Size) | 앱 옵션 (App Options) | 액티비티 런처 (Activities) |
 | :---: | :---: | :---: |
@@ -126,7 +127,7 @@
    - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
-1. **[AuraWindowManager-v1.0.10.apk 바로 다운로드 (3.60 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.10.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
+1. **[AuraWindowManager-v1.0.11.apk 바로 다운로드 (3.92 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.11.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
 2. 앱 실행 시 나타나는 **초기 필수 설정** 3단계 완료:
    - **1) Shizuku 권한 승인** (`권한 요청` → `항상 허용`)
    - **2) 배터리 최적화 해제** (`제한 없음`)
@@ -136,6 +137,16 @@
 ---
 
 ## 📋 최근 업데이트 내역 / Changelog
+
+### v1.0.11
+- **[추가] 7번째 탭 `입력키 관리 (Key Manager)` v2 정식 도입**
+  - **전체 ↔ 앱별 프로파일 계층 구조 (`앱 프로파일 > 전체 프로파일`)**: 앱에서 `기본` 그룹은 자동 상속(ON), 비기본 전역 그룹은 기본 OFF 및 접힘 상태로 시작하며 그룹 헤더 전체 토글·개별 토글·앱 전용 덮어쓰기(`이 앱만 편집`)를 지원합니다.
+  - **버튼 일괄 등록 & 그룹 전체 삭제**: 컨트롤러/리모컨 버튼을 연속 입력하면 블루투스/입력 기기 이름으로 새 그룹을 자동 생성해 중복 없이 `아무것도 안 함(NO_OP)` + `원본 키 차단 ON`으로 일괄 등록합니다. 그룹 삭제 시 소속 매핑과 앱 상속 참조까지 함께 완전 삭제됩니다.
+  - **4모드 단일 키 & 2키 동시 입력(콤보) 안정화**: `짧게 누름` / `더블탭` / `트리플탭` / `길게 누름`을 한 버튼에서 동시에 지원하며, 2키 콤보 입력 시 단일 키가 함께 실행되지 않도록 `110ms` 유예 창·`280ms` 억제·고착 키 방지를 적용했습니다. (기존 등록 버튼도 `원본 키 차단 ON` 자동 적용)
+  - **표준 104키 가상 키보드 · 물리 키 입력 대기 · 마우스 & 컨트롤러 자이로 에어마우스**: 영문 QWERTY + 한글 두벌식, `Ctrl`/`Alt`/`Shift`/`Win` 조합키, 가상 마우스 클릭/휠/커서 이동, Android 12+ 외부 컨트롤러 자이로 에어마우스(실시간 장치 감지·민감도·축 반전)를 지원합니다.
+  - **XR 카메라 전용 액션 4종 & 절전 키**: `XR 카메라 촬영/녹화 토글`, `사진 모드 전환`, `동영상 모드 전환`, `안전 종료`(녹화 저장 후 안전 종료, 자체 키 재가로채기 방지), `Sleep` / `Awake` / `Sleep·Awake 토글` 액션을 추가했습니다.
+  - **앱 선택 UI 4열 아이콘 그리드 통일 & 백업 지원**: 프로파일 추가·액션 앱/묶음·조건부 허용/제외·미디어 제어 대상 앱 선택창 전체를 `일반/시스템/백그라운드/전체` 분류 탭 + 4열 앱 아이콘 그리드로 통일하고 `입력키 관리` 전용 JSON 백업/복원을 추가했습니다.
+  - **참고**: XREAL Aura의 **`안경 홈키(314) + 안경 조광키(313)`**는 OS 내장 스크린샷 단축키이므로, 키 매퍼에서 해당 콤보는 액션을 `아무것도 안 함(NO_OP)` + `원본 키 차단 ON`으로 두면 중복 저장·깨짐 없이 OS가 1장만 정상 촬영합니다.
 
 ### v1.0.10
 - **[추가] 빠른 설정 게이지 바 3종 (안경 조광 0~4단계 · 화면 밝기 · 미디어 음량) & 2D 컨트롤 센터 그리드**
