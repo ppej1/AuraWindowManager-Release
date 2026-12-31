@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.11.apk">
-    <img src="https://img.shields.io/badge/Download-v1.0.11%20APK%20(3.92%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
+  <a href="https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.12.apk">
+    <img src="https://img.shields.io/badge/Download-v1.0.12%20APK%20(3.94%20MB)-0A84FF?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK">
   </a>
   <img src="https://img.shields.io/badge/Android%20XR-API%2033%2B-34C759?style=for-the-badge" alt="Android XR">
   <a href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api">
@@ -127,7 +127,7 @@
    - 📱 Google Play 다운로드: https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
 
 ### 설치 순서 (Quick Start)
-1. **[AuraWindowManager-v1.0.11.apk 바로 다운로드 (3.92 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.11.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
+1. **[AuraWindowManager-v1.0.12.apk 바로 다운로드 (3.94 MB)](https://github.com/ppej1/AuraWindowManager-Release/releases/latest/download/AuraWindowManager-v1.0.12.apk)** 후 설치 *([전체 릴리즈 목록 보기](https://github.com/ppej1/AuraWindowManager-Release/releases))*
 2. 앱 실행 시 나타나는 **초기 필수 설정** 3단계 완료:
    - **1) Shizuku 권한 승인** (`권한 요청` → `항상 허용`)
    - **2) 배터리 최적화 해제** (`제한 없음`)
@@ -137,6 +137,13 @@
 ---
 
 ## 📋 최근 업데이트 내역 / Changelog
+
+### v1.0.12
+- **[수정] 자동 화면 재정렬 전 경로 제어 보강**
+  - 앱 실행 · 창 전환 · 슬롯 앱 교체 · 포커스 복귀 · 개별/일괄 크기 변경 · 묶음 실행 · 개별/전체 앱 종료까지 모든 자동 재정렬 경로에 실시간 토글 게이트를 적용했습니다.
+  - 자동 화면 재정렬이 **OFF** 상태일 때는 기존 창 배치를 그대로 유지하며, 수동 `화면 재정렬` 버튼 및 이동 모드 자이로 자동 재정렬은 독립적으로 정상 동작합니다.
+- **[추가] 빠른 설정 `화면 재정렬` 롱프레스 토글**
+  - 빠른 설정(및 `전체 빠른 설정` 팝업)의 `화면 재정렬` 타일을 **짧게 누르면** 기존 수동 `화면 재정렬`을 실행하고, **꾹 누르면(롱프레스)** 자동 화면 재정렬 ON/OFF를 즉시 전환합니다(햅틱 · 한/영/일 안내 피드백 및 설정/백업 동기화).
 
 ### v1.0.11
 - **[추가] 7번째 탭 `입력키 관리 (Key Manager)` v2 정식 도입**
